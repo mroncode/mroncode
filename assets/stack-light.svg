@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 392" width="1000" height="392" role="img" aria-label="Languages: Haskell, Python, C++, Rust, OCaml, Bash, functional programming, type-level programming, advanced abstraction; Proofs: Liquid Haskell, Z3, Hoare logic, theorem proving, verified algorithms, formal logic; Systems: GHC, GHC Core, Cabal, Hspec, CUDA, custom GPU kernels, concurrency, performance, compiler engineering, metaprogramming, Linux; Quant: AI / ML, stochastic processes, time-series analysis, financial systems, accounting and audit">
+<style>
+  .m { font-family: 'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,monospace; }
+  .s { font-family: 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif; }
+  .ink { fill: #1f2328; }
+  .mu { fill: #59636e; }
+  .ty { fill: #5e5086; }
+  .kw { fill: #8f4e8b; }
+  
+</style>
+<g transform="translate(0.0,0)">
+<rect x=".5" y=".5" width="491.0" height="187" rx="12" fill="#1f2328" fill-opacity="0.03" stroke="#1f2328" stroke-opacity="0.16"/>
+<text class="m" x="22" y="38" font-size="15"><tspan class="kw">module</tspan> <tspan class="ty">Languages</tspan> <tspan class="kw">where</tspan></text>
+<rect x="22.0" y="62" width="79.3" height="28" rx="7" fill="#5e5086" fill-opacity="0.12"/>
+<text class="m ty" x="61.7" y="80.5" font-size="13" text-anchor="middle" font-weight="600">Haskell</text>
+<rect x="109.3" y="62" width="71.4" height="28" rx="7" fill="#1f2328" fill-opacity="0.05"/>
+<text class="m ink" x="145.0" y="80.5" font-size="13" text-anchor="middle">Python</text>
+<rect x="188.7" y="62" width="47.7" height="28" rx="7" fill="#1f2328" fill-opacity="0.05"/>
+<text class="m ink" x="212.6" y="80.5" font-size="13" text-anchor="middle">C++</text>
+<rect x="244.4" y="62" width="55.6" height="28" rx="7" fill="#1f2328" fill-opacity="0.05"/>
+<text class="m ink" x="272.2" y="80.5" font-size="13" text-anchor="middle">Rust</text>
+<rect x="308.0" y="62" width="63.5" height="28" rx="7" fill="#1f2328" fill-opacity="0.05"/>
+<text class="m ink" x="339.8" y="80.5" font-size="13" text-anchor="middle">OCaml</text>
+<rect x="379.5" y="62" width="55.6" height="28" rx="7" fill="#1f2328" fill-opacity="0.05"/>
+<text class="m ink" x="407.3" y="80.5" font-size="13" text-anchor="middle">Bash</text>
+<rect x="22.0" y="100" width="197.8" height="28" rx="7" fill="#1f2328" fill-opacity="0.05"/>
+<text class="m ink" x="120.9" y="118.5" font-size="13" text-anchor="middle">functional programming</text>
+<rect x="227.8" y="100" width="197.8" height="28" rx="7" fill="#1f2328" fill-opacity="0.05"/>
+<text class="m ink" x="326.7" y="118.5" font-size="13" text-anchor="middle">type-level programming</text>
+<rect x="22.0" y="138" width="182.0" height="28" rx="7" fill="#1f2328" fill-opacity="0.05"/>
+<text class="m ink" x="113.0" y="156.5" font-size="13" text-anchor="middle">advanced abstraction</text>
+</g>
+<g transform="translate(508.0,0)">
+<rect x=".5" y=".5" width="491.0" height="187" rx="12" fill="#1f2328" fill-opacity="0.03" stroke="#1f2328" stroke-opacity="0.16"/>
+<text class="m" x="22" y="38" font-size="15"><tspan class="kw">module</tspan> <tspan class="ty">Proofs</tspan> <tspan class="kw">where</tspan></text>
+<rect x="22.0" y="62" width="134.6" height="28" rx="7" fill="#5e5086" fill-opacity="0.12"/>
+<text class="m ty" x="89.3" y="80.5" font-size="13" text-anchor="middle" font-weight="600">Liquid Haskell</text>
+<rect x="164.6" y="62" width="39.8" height="28" rx="7" fill="#1f2328" fill-opacity="0.05"/>
+<text class="m ink" x="184.5" y="80.5" font-size="13" text-anchor="middle">Z3</text>
+<rect x="212.4" y="62" width="110.9" height="28" rx="7" fill="#1f2328" fill-opacity="0.05"/>
+<text class="m ink" x="267.9" y="80.5" font-size="13" text-anchor="middle">Hoare logic</text>
+<rect x="22.0" y="100" width="142.5" height="28" rx="7" fill="#1f2328" fill-opacity="0.05"/>
+<text class="m ink" x="93.2" y="118.5" font-size="13" text-anchor="middle">theorem proving</text>
+<rect x="172.5" y="100" width="174.1" height="28" rx="7" fill="#1f2328" fill-opacity="0.05"/>
+<text class="m ink" x="259.6" y="118.5" font-size="13" text-anchor="middle">verified algorithms</text>
+<rect x="22.0" y="138" width="118.8" height="28" rx="7" fill="#1f2328" fill-opacity="0.05"/>
+<text class="m ink" x="81.4" y="156.5" font-size="13" text-anchor="middle">formal logic</text>
+</g>
+<g transform="translate(0.0,204)">
+<rect x=".5" y=".5" width="491.0" height="187" rx="12" fill="#1f2328" fill-opacity="0.03" stroke="#1f2328" stroke-opacity="0.16"/>
+<text class="m" x="22" y="38" font-size="15"><tspan class="kw">module</tspan> <tspan class="ty">Systems</tspan> <tspan class="kw">where</tspan></text>
+<rect x="22.0" y="62" width="47.7" height="28" rx="7" fill="#5e5086" fill-opacity="0.12"/>
+<text class="m ty" x="45.9" y="80.5" font-size="13" text-anchor="middle" font-weight="600">GHC</text>
+<rect x="77.7" y="62" width="87.2" height="28" rx="7" fill="#1f2328" fill-opacity="0.05"/>
+<text class="m ink" x="121.3" y="80.5" font-size="13" text-anchor="middle">GHC Core</text>
+<rect x="172.9" y="62" width="63.5" height="28" rx="7" fill="#1f2328" fill-opacity="0.05"/>
+<text class="m ink" x="204.7" y="80.5" font-size="13" text-anchor="middle">Cabal</text>
+<rect x="244.4" y="62" width="63.5" height="28" rx="7" fill="#1f2328" fill-opacity="0.05"/>
+<text class="m ink" x="276.1" y="80.5" font-size="13" text-anchor="middle">Hspec</text>
+<rect x="315.9" y="62" width="55.6" height="28" rx="7" fill="#1f2328" fill-opacity="0.05"/>
+<text class="m ink" x="343.7" y="80.5" font-size="13" text-anchor="middle">CUDA</text>
+<rect x="22.0" y="100" width="166.2" height="28" rx="7" fill="#1f2328" fill-opacity="0.05"/>
+<text class="m ink" x="105.1" y="118.5" font-size="13" text-anchor="middle">custom GPU kernels</text>
+<rect x="196.2" y="100" width="110.9" height="28" rx="7" fill="#1f2328" fill-opacity="0.05"/>
+<text class="m ink" x="251.7" y="118.5" font-size="13" text-anchor="middle">concurrency</text>
+<rect x="315.1" y="100" width="110.9" height="28" rx="7" fill="#1f2328" fill-opacity="0.05"/>
+<text class="m ink" x="370.6" y="118.5" font-size="13" text-anchor="middle">performance</text>
+<rect x="22.0" y="138" width="182.0" height="28" rx="7" fill="#1f2328" fill-opacity="0.05"/>
+<text class="m ink" x="113.0" y="156.5" font-size="13" text-anchor="middle">compiler engineering</text>
+<rect x="212.0" y="138" width="142.5" height="28" rx="7" fill="#1f2328" fill-opacity="0.05"/>
+<text class="m ink" x="283.2" y="156.5" font-size="13" text-anchor="middle">metaprogramming</text>
+<rect x="362.5" y="138" width="63.5" height="28" rx="7" fill="#1f2328" fill-opacity="0.05"/>
+<text class="m ink" x="394.2" y="156.5" font-size="13" text-anchor="middle">Linux</text>
+</g>
+<g transform="translate(508.0,204)">
+<rect x=".5" y=".5" width="491.0" height="187" rx="12" fill="#1f2328" fill-opacity="0.03" stroke="#1f2328" stroke-opacity="0.16"/>
+<text class="m" x="22" y="38" font-size="15"><tspan class="kw">module</tspan> <tspan class="ty">Quant</tspan> <tspan class="kw">where</tspan></text>
+<rect x="22.0" y="62" width="79.3" height="28" rx="7" fill="#1f2328" fill-opacity="0.05"/>
+<text class="m ink" x="61.7" y="80.5" font-size="13" text-anchor="middle">AI / ML</text>
+<rect x="109.3" y="62" width="182.0" height="28" rx="7" fill="#1f2328" fill-opacity="0.05"/>
+<text class="m ink" x="200.3" y="80.5" font-size="13" text-anchor="middle">stochastic processes</text>
+<rect x="22.0" y="100" width="182.0" height="28" rx="7" fill="#1f2328" fill-opacity="0.05"/>
+<text class="m ink" x="113.0" y="118.5" font-size="13" text-anchor="middle">time-series analysis</text>
+<rect x="212.0" y="100" width="158.3" height="28" rx="7" fill="#1f2328" fill-opacity="0.05"/>
+<text class="m ink" x="291.1" y="118.5" font-size="13" text-anchor="middle">financial systems</text>
+<rect x="22.0" y="138" width="182.0" height="28" rx="7" fill="#1f2328" fill-opacity="0.05"/>
+<text class="m ink" x="113.0" y="156.5" font-size="13" text-anchor="middle">accounting and audit</text>
+</g>
+</svg>

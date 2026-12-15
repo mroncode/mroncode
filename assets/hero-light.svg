@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 390" width="1000" height="390" role="img" aria-labelledby="title desc">
+<title id="title">Ronak Gupta</title>
+<desc id="desc">ronak :: Idea -> Proof -> System. Data Science and AI at IIT Madras (final year), CA Final at ICAI, three years building safe AI and data systems at Aj Hindi Daily, teaching mathematics and computing for free through Shodhsrija Foundation.</desc>
+<style>
+  .m { font-family: 'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,monospace; }
+  .s { font-family: 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif; }
+  .ink { fill: #1f2328; }
+  .mu { fill: #59636e; }
+  .ty { fill: #5e5086; }
+  .kw { fill: #8f4e8b; }
+  
+  .type { animation: type 1.5s steps(32) .4s both; }
+  @keyframes type { from { transform: translateX(-640px); } to { transform: none; } }
+  .ln { opacity: 0; animation: show .01s linear both; }
+  .caret { animation: blink 1.1s steps(1) 3.6s infinite both; }
+  @keyframes show { to { opacity: 1; } }
+  @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) {
+    .type, .ln, .caret { animation: none; opacity: 1; transform: none; }
+  }
+</style>
+<defs><clipPath id="reveal"><rect class="type" x="40" y="110" width="640" height="60"/></clipPath></defs>
+<rect x="1" y="1" width="998" height="388" rx="14" fill="#1f2328" fill-opacity="0.03" stroke="#1f2328" stroke-opacity="0.16"/>
+<g>
+  <circle cx="30" cy="28" r="5" fill="#1f2328" fill-opacity=".22"/>
+  <circle cx="48" cy="28" r="5" fill="#1f2328" fill-opacity=".22"/>
+  <circle cx="66" cy="28" r="5" fill="#1f2328" fill-opacity=".22"/>
+  <text class="m mu" x="500.0" y="33" font-size="13" text-anchor="middle">ghci  ~/mroncode</text>
+</g>
+<line x1="1" y1="54" x2="999" y2="54" stroke="#1f2328" stroke-opacity="0.16"/>
+<text class="m mu" x="64" y="96" font-size="15">ghci&gt; :t ronak</text>
+<g clip-path="url(#reveal)">
+  <text class="m" x="64" y="152" font-size="34" font-weight="600" letter-spacing="-0.5">
+    <tspan class="ink">ronak</tspan><tspan class="mu"> :: </tspan><tspan class="ty">Idea</tspan><tspan class="mu"> -&gt; </tspan><tspan class="ty">Proof</tspan><tspan class="mu"> -&gt; </tspan><tspan class="ty">System</tspan>
+  </text>
+</g>
+<text class="m ln mu" x="64" y="194" font-size="15" style="animation-delay:1.9s">-- Ronak Gupta. I write programs that mean something, and then prove it.</text>
+<text class="m ln mu" x="64" y="232" font-size="15" style="animation-delay:2.05s">ghci&gt; :info ronak</text>
+<text class="m ln" x="64" y="262" font-size="15" style="animation-delay:2.20s"><tspan class="mu">-- </tspan><tspan class="kw">studies  </tspan><tspan class="ink" x="190">Data Science and AI at IIT Madras, final year</tspan></text>
+<text class="m ln" x="64" y="286" font-size="15" style="animation-delay:2.48s"><tspan class="mu">-- </tspan><tspan class="kw">qualifies</tspan><tspan class="ink" x="190">Chartered Accountancy, ICAI, CA Final</tspan></text>
+<text class="m ln" x="64" y="310" font-size="15" style="animation-delay:2.76s"><tspan class="mu">-- </tspan><tspan class="kw">builds   </tspan><tspan class="ink" x="190">safe AI and data systems, 3 years at Aj Hindi Daily</tspan></text>
+<text class="m ln" x="64" y="334" font-size="15" style="animation-delay:3.04s"><tspan class="mu">-- </tspan><tspan class="kw">teaches  </tspan><tspan class="ink" x="190">maths and computing for free, Shodhsrija Foundation</tspan></text>
+<text class="m ln" x="64" y="374" font-size="15" style="animation-delay:3.4s"><tspan class="mu">ghci&gt; </tspan><tspan class="ty caret">▍</tspan></text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 168" width="1000" height="168" role="img" aria-label="“Simplicity is prerequisite for reliability.” — Edsger W. Dijkstra. “The purpose of computing is insight, not numbers.” — Richard Hamming.">
+<style>
+  .m { font-family: 'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,monospace; }
+  .s { font-family: 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif; }
+  .ink { fill: #1f2328; }
+  .mu { fill: #59636e; }
+  .ty { fill: #5e5086; }
+  .kw { fill: #8f4e8b; }
+  
+</style>
+<line x1="500.0" y1="24" x2="500.0" y2="144" stroke="#1f2328" stroke-opacity="0.16"/>
+<text class="s ty" x="24.0" y="62" font-size="54" opacity=".5">“</text>
+<text class="s ink" x="58.0" y="64" font-size="25" font-style="italic">Simplicity is prerequisite</text>
+<text class="s ink" x="58.0" y="96" font-size="25" font-style="italic">for reliability.</text>
+<text class="m mu" x="58.0" y="144" font-size="13">-- Edsger W. Dijkstra</text>
+<text class="s ty" x="540.0" y="62" font-size="54" opacity=".5">“</text>
+<text class="s ink" x="574.0" y="64" font-size="25" font-style="italic">The purpose of computing is</text>
+<text class="s ink" x="574.0" y="96" font-size="25" font-style="italic">insight, not numbers.</text>
+<text class="m mu" x="574.0" y="144" font-size="13">-- Richard Hamming</text>
+</svg>
