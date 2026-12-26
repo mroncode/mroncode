@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img alt="ronak :: Idea -> Proof -> System. Ronak Gupta: Data Science and AI at IIT Madras (final year), CA Final at ICAI, three years building safe AI and data systems at Aj Hindi Daily, teaching maths and computing for free at Shodhsrija Foundation." src="assets/hero-light.svg" width="100%">
+  <img alt="Ronak :: Idea -> Proof -> System. Ronak Gupta: Data Science and AI at IIT Madras (final year), CA Final at ICAI, three years building safe AI and data systems at Aj Hindi Daily, teaching maths and computing for free at Shodhsrija Foundation." src="assets/hero-light.svg" width="100%">
 </picture>
 
 <p align="center">
